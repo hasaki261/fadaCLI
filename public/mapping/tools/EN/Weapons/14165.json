@@ -1,17 +1,39 @@
-
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-hhr-khhr2060049-HHR 1798212150 491570675</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+{
+    "ItemName": "Requiem Araneae",
+    "Rarity": 4,
+    "ImagePath": "Weapon_S_1651",
+    "Profession": {
+        "Type": "Anomaly",
+        "Name": "Anomaly"
+    },
+    "MainStat": {
+        "PropertyId": 12101,
+        "PropertyValue": 48
+    },
+    "SecondaryStat": {
+        "PropertyId": 30502,
+        "PropertyValue": 2400
+    },
+    "Talents": {
+        "1": {
+            "Title": "A Thousand Silken Threads",
+            "Description": "When the equipper deals <color=#2EB6FF>Electric DMG</color> with an <color=#FFFFFF>EX Special Attack</color>, their Anomaly Proficiency increases by <color=#2BAD00>30</color> for 30s, stacking up to 3 times. The duration of each stack is calculated separately. This effect can trigger once per skill use. At 3 stacks, DMG dealt by the equipper increases by <color=#2BAD00>35%</color>, and <color=#FFFFFF>Disorder</color> DMG increases by <color=#2BAD00>15%</color>."
+        },
+        "2": {
+            "Title": "A Thousand Silken Threads",
+            "Description": "When the equipper deals <color=#2EB6FF>Electric DMG</color> with an <color=#FFFFFF>EX Special Attack</color>, their Anomaly Proficiency increases by <color=#2BAD00>35</color> for 30s, stacking up to 3 times. The duration of each stack is calculated separately. This effect can trigger once per skill use. At 3 stacks, DMG dealt by the equipper increases by <color=#2BAD00>40.3%</color>, and <color=#FFFFFF>Disorder</color> DMG increases by <color=#2BAD00>17%</color>."
+        },
+        "3": {
+            "Title": "A Thousand Silken Threads",
+            "Description": "When the equipper deals <color=#2EB6FF>Electric DMG</color> with an <color=#FFFFFF>EX Special Attack</color>, their Anomaly Proficiency increases by <color=#2BAD00>39</color> for 30s, stacking up to 3 times. The duration of each stack is calculated separately. This effect can trigger once per skill use. At 3 stacks, DMG dealt by the equipper increases by <color=#2BAD00>45.5%</color>, and <color=#FFFFFF>Disorder</color> DMG increases by <color=#2BAD00>20%</color>."
+        },
+        "4": {
+            "Title": "A Thousand Silken Threads",
+            "Description": "When the equipper deals <color=#2EB6FF>Electric DMG</color> with an <color=#FFFFFF>EX Special Attack</color>, their Anomaly Proficiency increases by <color=#2BAD00>44</color> for 30s, stacking up to 3 times. The duration of each stack is calculated separately. This effect can trigger once per skill use. At 3 stacks, DMG dealt by the equipper increases by <color=#2BAD00>50.8%</color>, and <color=#FFFFFF>Disorder</color> DMG increases by <color=#2BAD00>22%</color>."
+        },
+        "5": {
+            "Title": "A Thousand Silken Threads",
+            "Description": "When the equipper deals <color=#2EB6FF>Electric DMG</color> with an <color=#FFFFFF>EX Special Attack</color>, their Anomaly Proficiency increases by <color=#2BAD00>48</color> for 30s, stacking up to 3 times. The duration of each stack is calculated separately. This effect can trigger once per skill use. At 3 stacks, DMG dealt by the equipper increases by <color=#2BAD00>56%</color>, and <color=#FFFFFF>Disorder</color> DMG increases by <color=#2BAD00>24%</color>."
+        }
+    }
+}

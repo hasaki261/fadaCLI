@@ -1,17 +1,39 @@
-
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200084-BUR 1798212148 1526026062</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+{
+    "ItemName": "Serpentine Seeker",
+    "Rarity": 4,
+    "ImagePath": "Weapon_S_1521",
+    "Profession": {
+        "Type": "Attack",
+        "Name": "Attack"
+    },
+    "MainStat": {
+        "PropertyId": 12101,
+        "PropertyValue": 48
+    },
+    "SecondaryStat": {
+        "PropertyId": 30502,
+        "PropertyValue": 2400
+    },
+    "Talents": {
+        "1": {
+            "Title": "Bioengineered Venom",
+            "Description": "CRIT Rate increases by <color=#2BAD00>25%</color>. When the equipper consumes at least 20 Energy in a single instance, every 20 Energy consumed grants 3s of a buff: when dealing <color=#2EB6FF>Electric DMG</color>, ignore <color=#2BAD00>28%</color> of the target's DEF. Repeated triggers extend the duration, up to a maximum of 30s. When entering combat, gain 10s of this buff. While the equipper is not the active character, the duration no longer decreases."
+        },
+        "2": {
+            "Title": "Bioengineered Venom",
+            "Description": "CRIT Rate increases by <color=#2BAD00>28.8%</color>. When the equipper consumes at least 20 Energy in a single instance, every 20 Energy consumed grants 3s of a buff: when dealing <color=#2EB6FF>Electric DMG</color>, ignore <color=#2BAD00>31.5%</color> of the target's DEF. Repeated triggers extend the duration, up to a maximum of 30s. When entering combat, gain 10s of this buff. While the equipper is not the active character, the duration no longer decreases."
+        },
+        "3": {
+            "Title": "Bioengineered Venom",
+            "Description": "CRIT Rate increases by <color=#2BAD00>32.5%</color>. When the equipper consumes at least 20 Energy in a single instance, every 20 Energy consumed grants 3s of a buff: when dealing <color=#2EB6FF>Electric DMG</color>, ignore <color=#2BAD00>35%</color> of the target's DEF. Repeated triggers extend the duration, up to a maximum of 30s. When entering combat, gain 10s of this buff. While the equipper is not the active character, the duration no longer decreases."
+        },
+        "4": {
+            "Title": "Bioengineered Venom",
+            "Description": "CRIT Rate increases by <color=#2BAD00>36.3%</color>. When the equipper consumes at least 20 Energy in a single instance, every 20 Energy consumed grants 3s of a buff: when dealing <color=#2EB6FF>Electric DMG</color>, ignore <color=#2BAD00>38.5%</color> of the target's DEF. Repeated triggers extend the duration, up to a maximum of 30s. When entering combat, gain 10s of this buff. While the equipper is not the active character, the duration no longer decreases."
+        },
+        "5": {
+            "Title": "Bioengineered Venom",
+            "Description": "CRIT Rate increases by <color=#2BAD00>40%</color>. When the equipper consumes at least 20 Energy in a single instance, every 20 Energy consumed grants 3s of a buff: when dealing <color=#2EB6FF>Electric DMG</color>, ignore <color=#2BAD00>42%</color> of the target's DEF. Repeated triggers extend the duration, up to a maximum of 30s. When entering combat, gain 10s of this buff. While the equipper is not the active character, the duration no longer decreases."
+        }
+    }
+}

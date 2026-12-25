@@ -1,17 +1,39 @@
-
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-hhr-khhr2060032-HHR 1798212144 1872951184</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+{
+    "ItemName": "Elegant Vanity",
+    "Rarity": 4,
+    "ImagePath": "Weapon_S_1311",
+    "Profession": {
+        "Type": "Support",
+        "Name": "Support"
+    },
+    "MainStat": {
+        "PropertyId": 12101,
+        "PropertyValue": 48
+    },
+    "SecondaryStat": {
+        "PropertyId": 12102,
+        "PropertyValue": 1200
+    },
+    "Talents": {
+        "1": {
+            "Title": "Untold Beauty",
+            "Description": "When any squad member enters the field through a <color=#FFFFFF>Quick Assist</color>, <color=#FFFFFF>Chain Attack</color>, <color=#FFFFFF>Defensive Assist</color>, or <color=#FFFFFF>Evasive Assist</color>, the equipper gains <color=#2BAD00>5</color> Energy. This effect can trigger once every 5s. When the equipper consumes 25 or more Energy, the DMG dealt by all squad members increases by <color=#2BAD00>10%</color>, stacking up to 2 times, and lasting 20s. Repeated triggers reset the duration. Only one instance of this effect can exist in the same squad."
+        },
+        "2": {
+            "Title": "Untold Beauty",
+            "Description": "When any squad member enters the field through a <color=#FFFFFF>Quick Assist</color>, <color=#FFFFFF>Chain Attack</color>, <color=#FFFFFF>Defensive Assist</color>, or <color=#FFFFFF>Evasive Assist</color>, the equipper gains <color=#2BAD00>5.5</color> Energy. This effect can trigger once every 5s. When the equipper consumes 25 or more Energy, the DMG dealt by all squad members increases by <color=#2BAD00>11.5%</color>, stacking up to 2 times, and lasting 20s. Repeated triggers reset the duration. Only one instance of this effect can exist in the same squad."
+        },
+        "3": {
+            "Title": "Untold Beauty",
+            "Description": "When any squad member enters the field through a <color=#FFFFFF>Quick Assist</color>, <color=#FFFFFF>Chain Attack</color>, <color=#FFFFFF>Defensive Assist</color>, or <color=#FFFFFF>Evasive Assist</color>, the equipper gains <color=#2BAD00>6</color> Energy. This effect can trigger once every 5s. When the equipper consumes 25 or more Energy, the DMG dealt by all squad members increases by <color=#2BAD00>13%</color>, stacking up to 2 times, and lasting 20s. Repeated triggers reset the duration. Only one instance of this effect can exist in the same squad."
+        },
+        "4": {
+            "Title": "Untold Beauty",
+            "Description": "When any squad member enters the field through a <color=#FFFFFF>Quick Assist</color>, <color=#FFFFFF>Chain Attack</color>, <color=#FFFFFF>Defensive Assist</color>, or <color=#FFFFFF>Evasive Assist</color>, the equipper gains <color=#2BAD00>6.5</color> Energy. This effect can trigger once every 5s. When the equipper consumes 25 or more Energy, the DMG dealt by all squad members increases by <color=#2BAD00>14.5%</color>, stacking up to 2 times, and lasting 20s. Repeated triggers reset the duration. Only one instance of this effect can exist in the same squad."
+        },
+        "5": {
+            "Title": "Untold Beauty",
+            "Description": "When any squad member enters the field through a <color=#FFFFFF>Quick Assist</color>, <color=#FFFFFF>Chain Attack</color>, <color=#FFFFFF>Defensive Assist</color>, or <color=#FFFFFF>Evasive Assist</color>, the equipper gains <color=#2BAD00>7</color> Energy. This effect can trigger once every 5s. When the equipper consumes 25 or more Energy, the DMG dealt by all squad members increases by <color=#2BAD00>16%</color>, stacking up to 2 times, and lasting 20s. Repeated triggers reset the duration. Only one instance of this effect can exist in the same squad."
+        }
+    }
+}

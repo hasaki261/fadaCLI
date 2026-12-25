@@ -1,17 +1,39 @@
-
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-hhr-khhr2060055-HHR 1798212051 896862315</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+{
+    "ItemName": "[Reverberação] Tipo III",
+    "Rarity": 2,
+    "ImagePath": "Weapon_B_Common_06",
+    "Profession": {
+        "Type": "Support",
+        "Name": "Assistência"
+    },
+    "MainStat": {
+        "PropertyId": 12101,
+        "PropertyValue": 32
+    },
+    "SecondaryStat": {
+        "PropertyId": 11102,
+        "PropertyValue": 800
+    },
+    "Talents": {
+        "1": {
+            "Title": "Som Explosivo",
+            "Description": "<color=#FFFFFF>Ataques em Cadeia</color> ou <color=#FFFFFF>Supremos</color> aumentam <color=#2BAD00>8%</color> do ATQ de toda a equipe por 10s. Esse efeito pode ser ativado uma vez a cada 20s. Efeitos passivos de mesmo nome não são acumulados."
+        },
+        "2": {
+            "Title": "Som Explosivo",
+            "Description": "<color=#FFFFFF>Ataques em Cadeia</color> ou <color=#FFFFFF>Supremos</color> aumentam <color=#2BAD00>9%</color> do ATQ de toda a equipe por 10s. Esse efeito pode ser ativado uma vez a cada 20s. Efeitos passivos de mesmo nome não são acumulados."
+        },
+        "3": {
+            "Title": "Som Explosivo",
+            "Description": "<color=#FFFFFF>Ataques em Cadeia</color> ou <color=#FFFFFF>Supremos</color> aumentam <color=#2BAD00>10%</color> do ATQ de toda a equipe por 10s. Esse efeito pode ser ativado uma vez a cada 20s. Efeitos passivos de mesmo nome não são acumulados."
+        },
+        "4": {
+            "Title": "Som Explosivo",
+            "Description": "<color=#FFFFFF>Ataques em Cadeia</color> ou <color=#FFFFFF>Supremos</color> aumentam <color=#2BAD00>11%</color> do ATQ de toda a equipe por 10s. Esse efeito pode ser ativado uma vez a cada 20s. Efeitos passivos de mesmo nome não são acumulados."
+        },
+        "5": {
+            "Title": "Som Explosivo",
+            "Description": "<color=#FFFFFF>Ataques em Cadeia</color> ou <color=#FFFFFF>Supremos</color> aumentam <color=#2BAD00>12%</color> do ATQ de toda a equipe por 10s. Esse efeito pode ser ativado uma vez a cada 20s. Efeitos passivos de mesmo nome não são acumulados."
+        }
+    }
+}

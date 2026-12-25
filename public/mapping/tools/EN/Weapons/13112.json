@@ -1,17 +1,39 @@
-
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200121-BUR 1798212138 1163650782</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+{
+    "ItemName": "Big Cylinder",
+    "Rarity": 3,
+    "ImagePath": "Weapon_A_1121",
+    "Profession": {
+        "Type": "Defense",
+        "Name": "Defense"
+    },
+    "MainStat": {
+        "PropertyId": 12101,
+        "PropertyValue": 42
+    },
+    "SecondaryStat": {
+        "PropertyId": 13102,
+        "PropertyValue": 1600
+    },
+    "Talents": {
+        "1": {
+            "Title": "Ten Ton Top",
+            "Description": "Reduces DMG taken by <color=#2BAD00>7.5%</color>. After being attacked, the next attack to hit an enemy will trigger a critical hit and deal <color=#2BAD00>600%</color> of the equipper's DEF as additional DMG. This effect can be triggered once every 7.5s."
+        },
+        "2": {
+            "Title": "Ten Ton Top",
+            "Description": "Reduces DMG taken by <color=#2BAD00>8.5%</color>. After being attacked, the next attack to hit an enemy will trigger a critical hit and deal <color=#2BAD00>690%</color> of the equipper's DEF as additional DMG. This effect can be triggered once every 7.5s."
+        },
+        "3": {
+            "Title": "Ten Ton Top",
+            "Description": "Reduces DMG taken by <color=#2BAD00>9.5%</color>. After being attacked, the next attack to hit an enemy will trigger a critical hit and deal <color=#2BAD00>780%</color> of the equipper's DEF as additional DMG. This effect can be triggered once every 7.5s."
+        },
+        "4": {
+            "Title": "Ten Ton Top",
+            "Description": "Reduces DMG taken by <color=#2BAD00>10.5%</color>. After being attacked, the next attack to hit an enemy will trigger a critical hit and deal <color=#2BAD00>870%</color> of the equipper's DEF as additional DMG. This effect can be triggered once every 7.5s."
+        },
+        "5": {
+            "Title": "Ten Ton Top",
+            "Description": "Reduces DMG taken by <color=#2BAD00>12%</color>. After being attacked, the next attack to hit an enemy will trigger a critical hit and deal <color=#2BAD00>960%</color> of the equipper's DEF as additional DMG. This effect can be triggered once every 7.5s."
+        }
+    }
+}

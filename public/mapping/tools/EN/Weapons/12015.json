@@ -1,17 +1,39 @@
-
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200078-BUR 1798212131 1845210447</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+{
+    "ItemName": "[Cinder] Cobalt",
+    "Rarity": 2,
+    "ImagePath": "Weapon_B_Common_15",
+    "Profession": {
+        "Type": "Rupture",
+        "Name": "Rupture"
+    },
+    "MainStat": {
+        "PropertyId": 12101,
+        "PropertyValue": 32
+    },
+    "SecondaryStat": {
+        "PropertyId": 11102,
+        "PropertyValue": 800
+    },
+    "Talents": {
+        "1": {
+            "Title": "Dim Flame",
+            "Description": "Upon becoming the active character in combat, the equipper's ATK increases by <color=#2BAD00>7.2%</color> for 10s. This effect can trigger once every 20s."
+        },
+        "2": {
+            "Title": "Dim Flame",
+            "Description": "Upon becoming the active character in combat, the equipper's ATK increases by <color=#2BAD00>8.2%</color> for 10s. This effect can trigger once every 20s."
+        },
+        "3": {
+            "Title": "Dim Flame",
+            "Description": "Upon becoming the active character in combat, the equipper's ATK increases by <color=#2BAD00>9.3%</color> for 10s. This effect can trigger once every 20s."
+        },
+        "4": {
+            "Title": "Dim Flame",
+            "Description": "Upon becoming the active character in combat, the equipper's ATK increases by <color=#2BAD00>10.4%</color> for 10s. This effect can trigger once every 20s."
+        },
+        "5": {
+            "Title": "Dim Flame",
+            "Description": "Upon becoming the active character in combat, the equipper's ATK increases by <color=#2BAD00>11.5%</color> for 10s. This effect can trigger once every 20s."
+        }
+    }
+}

@@ -1,17 +1,39 @@
-
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200169-BUR 1798212142 3417040721</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+{
+    "ItemName": "Fusion Compiler",
+    "Rarity": 4,
+    "ImagePath": "Weapon_S_1181",
+    "Profession": {
+        "Type": "Anomaly",
+        "Name": "Anomaly"
+    },
+    "MainStat": {
+        "PropertyId": 12101,
+        "PropertyValue": 46
+    },
+    "SecondaryStat": {
+        "PropertyId": 23103,
+        "PropertyValue": 960
+    },
+    "Talents": {
+        "1": {
+            "Title": "Data Flood",
+            "Description": "Increases ATK by <color=#2BAD00>12%</color>.\nWhen using a <color=#FFFFFF>Special Attack</color> or <color=#FFFFFF>EX Special Attack</color>, the equipper's Anomaly Proficiency is increased by <color=#2BAD00>25</color> for 8s, stacking up to 3 times. The duration of each stack is calculated separately."
+        },
+        "2": {
+            "Title": "Data Flood",
+            "Description": "Increases ATK by <color=#2BAD00>15%</color>.\nWhen using a <color=#FFFFFF>Special Attack</color> or <color=#FFFFFF>EX Special Attack</color>, the equipper's Anomaly Proficiency is increased by <color=#2BAD00>31</color> for 8s, stacking up to 3 times. The duration of each stack is calculated separately."
+        },
+        "3": {
+            "Title": "Data Flood",
+            "Description": "Increases ATK by <color=#2BAD00>18%</color>.\nWhen using a <color=#FFFFFF>Special Attack</color> or <color=#FFFFFF>EX Special Attack</color>, the equipper's Anomaly Proficiency is increased by <color=#2BAD00>37</color> for 8s, stacking up to 3 times. The duration of each stack is calculated separately."
+        },
+        "4": {
+            "Title": "Data Flood",
+            "Description": "Increases ATK by <color=#2BAD00>21%</color>.\nWhen using a <color=#FFFFFF>Special Attack</color> or <color=#FFFFFF>EX Special Attack</color>, the equipper's Anomaly Proficiency is increased by <color=#2BAD00>43</color> for 8s, stacking up to 3 times. The duration of each stack is calculated separately."
+        },
+        "5": {
+            "Title": "Data Flood",
+            "Description": "Increases ATK by <color=#2BAD00>24%</color>.\nWhen using a <color=#FFFFFF>Special Attack</color> or <color=#FFFFFF>EX Special Attack</color>, the equipper's Anomaly Proficiency is increased by <color=#2BAD00>50</color> for 8s, stacking up to 3 times. The duration of each stack is calculated separately."
+        }
+    }
+}

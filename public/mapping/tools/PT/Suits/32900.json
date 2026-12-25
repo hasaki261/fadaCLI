@@ -1,17 +1,8 @@
-
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200137-BUR 1798212040 1574579787</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+{
+    "Icon": "SuitShadow",
+    "Name": "Harmonia das Sombras",
+    "SetBonus": {
+        "2": "O Dano dos <color=#FFFFFF>Ataques Subsequentes</color> e <color=#FFFFFF>Ataques Rápidos</color> aumenta 15%.",
+        "4": "Quando um <color=#FFFFFF>Ataque Subsequente</color> ou um <color=#FFFFFF>Ataque Rápido</color> atinge um inimigo, e se o dano causado é do mesmo tipo que o do portador, o atacante ganha 1 acúmulo de bônus. Esse efeito pode ser desencadeado uma vez por ataque. Para cada acúmulo do efeito, o ATQ do portador aumenta 4% e a Taxa CRIT aumenta 4%. Esse efeito pode ser acumulado até 3 vezes e dura 15s. Ativações repetidas reiniciam a duração."
+    }
+}

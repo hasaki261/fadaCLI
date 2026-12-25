@@ -1,17 +1,39 @@
-
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-hhr-khhr2060036-HHR 1798212054 3038382232</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+{
+    "ItemName": "Abraço da Primavera",
+    "Rarity": 3,
+    "ImagePath": "Weapon_A_Common_11",
+    "Profession": {
+        "Type": "Defense",
+        "Name": "Defensor"
+    },
+    "MainStat": {
+        "PropertyId": 12101,
+        "PropertyValue": 40
+    },
+    "SecondaryStat": {
+        "PropertyId": 12102,
+        "PropertyValue": 1000
+    },
+    "Talents": {
+        "1": {
+            "Title": "Sopa das Águas Termais",
+            "Description": "O portador sofre <color=#2BAD00>7,5%</color> menos dano.\nAo ser atacado, sua Taxa de Geração de Energia aumenta <color=#2BAD00>10%</color> por 12s. Quando o portador sai de campo, o bônus é transferido para o novo personagem em campo e tem a duração renovada. Efeitos passivos de mesmo nome não são acumulados."
+        },
+        "2": {
+            "Title": "Sopa das Águas Termais",
+            "Description": "O portador sofre <color=#2BAD00>8,5%</color> menos dano.\nAo ser atacado, sua Taxa de Geração de Energia aumenta <color=#2BAD00>11,5%</color> por 12s. Quando o portador sai de campo, o bônus é transferido para o novo personagem em campo e tem a duração renovada. Efeitos passivos de mesmo nome não são acumulados."
+        },
+        "3": {
+            "Title": "Sopa das Águas Termais",
+            "Description": "O portador sofre <color=#2BAD00>9,5%</color> menos dano.\nAo ser atacado, sua Taxa de Geração de Energia aumenta <color=#2BAD00>13%</color> por 12s. Quando o portador sai de campo, o bônus é transferido para o novo personagem em campo e tem a duração renovada. Efeitos passivos de mesmo nome não são acumulados."
+        },
+        "4": {
+            "Title": "Sopa das Águas Termais",
+            "Description": "O portador sofre <color=#2BAD00>10,5%</color> menos dano.\nAo ser atacado, sua Taxa de Geração de Energia aumenta <color=#2BAD00>14,5%</color> por 12s. Quando o portador sai de campo, o bônus é transferido para o novo personagem em campo e tem a duração renovada. Efeitos passivos de mesmo nome não são acumulados."
+        },
+        "5": {
+            "Title": "Sopa das Águas Termais",
+            "Description": "O portador sofre <color=#2BAD00>12%</color> menos dano.\nAo ser atacado, sua Taxa de Geração de Energia aumenta <color=#2BAD00>16%</color> por 12s. Quando o portador sai de campo, o bônus é transferido para o novo personagem em campo e tem a duração renovada. Efeitos passivos de mesmo nome não são acumulados."
+        }
+    }
+}

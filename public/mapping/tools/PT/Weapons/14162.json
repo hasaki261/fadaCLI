@@ -1,17 +1,39 @@
-
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200061-BUR 1798212066 824990590</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+{
+    "ItemName": "Caixão da Lua Carmesim",
+    "Rarity": 4,
+    "ImagePath": "Weapon_S_1621",
+    "Profession": {
+        "Type": "Stun",
+        "Name": "Atordoador"
+    },
+    "MainStat": {
+        "PropertyId": 12101,
+        "PropertyValue": 48
+    },
+    "SecondaryStat": {
+        "PropertyId": 30502,
+        "PropertyValue": 2400
+    },
+    "Talents": {
+        "1": {
+            "Title": "Insone Noite Eterna",
+            "Description": "A Taxa CRIT do portador aumenta <color=#2BAD00>24%</color>, e o dano ignora <color=#2BAD00>15%</color> da <color=#A6C5FD>Resistência a Dano de Vento</color> do alvo. Ao usar o <color=#FFFFFF>Ataque Especial Reforçado</color> e causar <color=#A6C5FD>dano de Vento</color>, o portador causa <color=#2BAD00>16%</color> mais Atordoamento, e os demais personagens da equipe causam <color=#2BAD00>20%</color> mais dano por 50s. Ativações repetidas reiniciam a duração. Somente uma instância do efeito de dano adicional pode acontecer na equipe."
+        },
+        "2": {
+            "Title": "Insone Noite Eterna",
+            "Description": "A Taxa CRIT do portador aumenta <color=#2BAD00>26%</color>, e o dano ignora <color=#2BAD00>17,3%</color> da <color=#A6C5FD>Resistência a Dano de Vento</color> do alvo. Ao usar o <color=#FFFFFF>Ataque Especial Reforçado</color> e causar <color=#A6C5FD>dano de Vento</color>, o portador causa <color=#2BAD00>18,4%</color> mais Atordoamento, e os demais personagens da equipe causam <color=#2BAD00>23%</color> mais dano por 50s. Ativações repetidas reiniciam a duração. Somente uma instância do efeito de dano adicional pode acontecer na equipe."
+        },
+        "3": {
+            "Title": "Insone Noite Eterna",
+            "Description": "A Taxa CRIT do portador aumenta <color=#2BAD00>28%</color>, e o dano ignora <color=#2BAD00>19,5%</color> da <color=#A6C5FD>Resistência a Dano de Vento</color> do alvo. Ao usar o <color=#FFFFFF>Ataque Especial Reforçado</color> e causar <color=#A6C5FD>dano de Vento</color>, o portador causa <color=#2BAD00>20,8%</color> mais Atordoamento, e os demais personagens da equipe causam <color=#2BAD00>26%</color> mais dano por 50s. Ativações repetidas reiniciam a duração. Somente uma instância do efeito de dano adicional pode acontecer na equipe."
+        },
+        "4": {
+            "Title": "Insone Noite Eterna",
+            "Description": "A Taxa CRIT do portador aumenta <color=#2BAD00>30%</color>, e o dano ignora <color=#2BAD00>21,8%</color> da <color=#A6C5FD>Resistência a Dano de Vento</color> do alvo. Ao usar o <color=#FFFFFF>Ataque Especial Reforçado</color> e causar <color=#A6C5FD>dano de Vento</color>, o portador causa <color=#2BAD00>23,2%</color> mais Atordoamento, e os demais personagens da equipe causam <color=#2BAD00>29%</color> mais dano por 50s. Ativações repetidas reiniciam a duração. Somente uma instância do efeito de dano adicional pode acontecer na equipe."
+        },
+        "5": {
+            "Title": "Insone Noite Eterna",
+            "Description": "A Taxa CRIT do portador aumenta <color=#2BAD00>32%</color>, e o dano ignora <color=#2BAD00>24%</color> da <color=#A6C5FD>Resistência a Dano de Vento</color> do alvo. Ao usar o <color=#FFFFFF>Ataque Especial Reforçado</color> e causar <color=#A6C5FD>dano de Vento</color>, o portador causa <color=#2BAD00>25,6%</color> mais Atordoamento, e os demais personagens da equipe causam <color=#2BAD00>32%</color> mais dano por 50s. Ativações repetidas reiniciam a duração. Somente uma instância do efeito de dano adicional pode acontecer na equipe."
+        }
+    }
+}

@@ -1,17 +1,39 @@
-
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-hhr-khhr2060041-HHR 1798212059 2044288130</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+{
+    "ItemName": "Almofada de Aço",
+    "Rarity": 4,
+    "ImagePath": "Weapon_S_1021",
+    "Profession": {
+        "Type": "Attack",
+        "Name": "Atacante"
+    },
+    "MainStat": {
+        "PropertyId": 12101,
+        "PropertyValue": 46
+    },
+    "SecondaryStat": {
+        "PropertyId": 20103,
+        "PropertyValue": 960
+    },
+    "Talents": {
+        "1": {
+            "Title": "Garras Felinas Metálicas",
+            "Description": "O <color=#F0D12B>Dano Físico</color> aumenta <color=#2BAD00>20%</color>. Ao atingir um inimigo pela retaguarda, o dano causado pelo portador aumenta <color=#2BAD00>25%</color>."
+        },
+        "2": {
+            "Title": "Garras Felinas Metálicas",
+            "Description": "O <color=#F0D12B>Dano Físico</color> aumenta <color=#2BAD00>25%</color>. Ao atingir um inimigo pela retaguarda, o dano causado pelo portador aumenta <color=#2BAD00>31,5%</color>."
+        },
+        "3": {
+            "Title": "Garras Felinas Metálicas",
+            "Description": "O <color=#F0D12B>Dano Físico</color> aumenta <color=#2BAD00>30%</color>. Ao atingir um inimigo pela retaguarda, o dano causado pelo portador aumenta <color=#2BAD00>38%</color>."
+        },
+        "4": {
+            "Title": "Garras Felinas Metálicas",
+            "Description": "O <color=#F0D12B>Dano Físico</color> aumenta <color=#2BAD00>35%</color>. Ao atingir um inimigo pela retaguarda, o dano causado pelo portador aumenta <color=#2BAD00>44%</color>."
+        },
+        "5": {
+            "Title": "Garras Felinas Metálicas",
+            "Description": "O <color=#F0D12B>Dano Físico</color> aumenta <color=#2BAD00>40%</color>. Ao atingir um inimigo pela retaguarda, o dano causado pelo portador aumenta <color=#2BAD00>50%</color>."
+        }
+    }
+}

@@ -1,17 +1,39 @@
-
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200082-BUR 1798212135 3509853151</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+{
+    "ItemName": "Marcato Desire",
+    "Rarity": 3,
+    "ImagePath": "Weapon_A_Common_15",
+    "Profession": {
+        "Type": "Attack",
+        "Name": "Attack"
+    },
+    "MainStat": {
+        "PropertyId": 12101,
+        "PropertyValue": 40
+    },
+    "SecondaryStat": {
+        "PropertyId": 20103,
+        "PropertyValue": 800
+    },
+    "Talents": {
+        "1": {
+            "Title": "Get Everyone Fired Up",
+            "Description": "When an <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Chain Attack</color> hits an enemy, the equipper's ATK increases by <color=#2BAD00>6%</color> for 8s. While the target is under an Attribute Anomaly, this effect is increased by an additional <color=#2BAD00>6%</color>."
+        },
+        "2": {
+            "Title": "Get Everyone Fired Up",
+            "Description": "When an <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Chain Attack</color> hits an enemy, the equipper's ATK increases by <color=#2BAD00>6.9%</color> for 8s. While the target is under an Attribute Anomaly, this effect is increased by an additional <color=#2BAD00>6.9%</color>."
+        },
+        "3": {
+            "Title": "Get Everyone Fired Up",
+            "Description": "When an <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Chain Attack</color> hits an enemy, the equipper's ATK increases by <color=#2BAD00>7.8%</color> for 8s. While the target is under an Attribute Anomaly, this effect is increased by an additional <color=#2BAD00>7.8%</color>."
+        },
+        "4": {
+            "Title": "Get Everyone Fired Up",
+            "Description": "When an <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Chain Attack</color> hits an enemy, the equipper's ATK increases by <color=#2BAD00>8.7%</color> for 8s. While the target is under an Attribute Anomaly, this effect is increased by an additional <color=#2BAD00>8.7%</color>."
+        },
+        "5": {
+            "Title": "Get Everyone Fired Up",
+            "Description": "When an <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Chain Attack</color> hits an enemy, the equipper's ATK increases by <color=#2BAD00>9.6%</color> for 8s. While the target is under an Attribute Anomaly, this effect is increased by an additional <color=#2BAD00>9.6%</color>."
+        }
+    }
+}
