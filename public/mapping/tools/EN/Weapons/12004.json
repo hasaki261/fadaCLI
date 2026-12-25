@@ -1,39 +1,17 @@
-{
-    "ItemName": "[Reverb] Mark I",
-    "Rarity": 2,
-    "ImagePath": "Weapon_B_Common_04",
-    "Profession": {
-        "Type": "Support",
-        "Name": "Support"
-    },
-    "MainStat": {
-        "PropertyId": 12101,
-        "PropertyValue": 32
-    },
-    "SecondaryStat": {
-        "PropertyId": 12102,
-        "PropertyValue": 800
-    },
-    "Talents": {
-        "1": {
-            "Title": "Changing Tides",
-            "Description": "Launching an <color=#FFFFFF>EX Special Attack</color> increases all squad members' Impact by <color=#2BAD00>8%</color> for 10s. This effect can trigger once every 20s. Passive effects of the same name do not stack."
-        },
-        "2": {
-            "Title": "Changing Tides",
-            "Description": "Launching an <color=#FFFFFF>EX Special Attack</color> increases all squad members' Impact by <color=#2BAD00>9%</color> for 10s. This effect can trigger once every 20s. Passive effects of the same name do not stack."
-        },
-        "3": {
-            "Title": "Changing Tides",
-            "Description": "Launching an <color=#FFFFFF>EX Special Attack</color> increases all squad members' Impact by <color=#2BAD00>10%</color> for 10s. This effect can trigger once every 20s. Passive effects of the same name do not stack."
-        },
-        "4": {
-            "Title": "Changing Tides",
-            "Description": "Launching an <color=#FFFFFF>EX Special Attack</color> increases all squad members' Impact by <color=#2BAD00>11%</color> for 10s. This effect can trigger once every 20s. Passive effects of the same name do not stack."
-        },
-        "5": {
-            "Title": "Changing Tides",
-            "Description": "Launching an <color=#FFFFFF>EX Special Attack</color> increases all squad members' Impact by <color=#2BAD00>12%</color> for 10s. This effect can trigger once every 20s. Passive effects of the same name do not stack."
-        }
-    }
-}
+
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-hhr-khhr2060026-HHR 1798212128 1032219172</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>

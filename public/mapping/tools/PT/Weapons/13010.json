@@ -1,39 +1,17 @@
-{
-    "ItemName": "Band de Coelhinho",
-    "Rarity": 3,
-    "ImagePath": "Weapon_A_Common_10",
-    "Profession": {
-        "Type": "Defense",
-        "Name": "Defensor"
-    },
-    "MainStat": {
-        "PropertyId": 12101,
-        "PropertyValue": 40
-    },
-    "SecondaryStat": {
-        "PropertyId": 13102,
-        "PropertyValue": 1600
-    },
-    "Talents": {
-        "1": {
-            "Title": "Coelhinho Fofo",
-            "Description": "O Máx. de PV aumenta <color=#2BAD00>8%</color>. O ATQ do portador aumenta <color=#2BAD00>10%</color> quando ele tiver um Escudo."
-        },
-        "2": {
-            "Title": "Coelhinho Fofo",
-            "Description": "O Máx. de PV aumenta <color=#2BAD00>9,2%</color>. O ATQ do portador aumenta <color=#2BAD00>11,5%</color> quando ele tiver um Escudo."
-        },
-        "3": {
-            "Title": "Coelhinho Fofo",
-            "Description": "O Máx. de PV aumenta <color=#2BAD00>10,4%</color>. O ATQ do portador aumenta <color=#2BAD00>13%</color> quando ele tiver um Escudo."
-        },
-        "4": {
-            "Title": "Coelhinho Fofo",
-            "Description": "O Máx. de PV aumenta <color=#2BAD00>11,6%</color>. O ATQ do portador aumenta <color=#2BAD00>14,5%</color> quando ele tiver um Escudo."
-        },
-        "5": {
-            "Title": "Coelhinho Fofo",
-            "Description": "O Máx. de PV aumenta <color=#2BAD00>12,8%</color>. O ATQ do portador aumenta <color=#2BAD00>16%</color> quando ele tiver um Escudo."
-        }
-    }
-}
+
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-hhr-khhr2060052-HHR 1798212054 188928903</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>

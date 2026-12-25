@@ -1,39 +1,17 @@
-{
-    "ItemName": "Baú da Fortuna",
-    "Rarity": 3,
-    "ImagePath": "Weapon_A_1031",
-    "Profession": {
-        "Type": "Support",
-        "Name": "Assistência"
-    },
-    "MainStat": {
-        "PropertyId": 12101,
-        "PropertyValue": 42
-    },
-    "SecondaryStat": {
-        "PropertyId": 30502,
-        "PropertyValue": 2000
-    },
-    "Talents": {
-        "1": {
-            "Title": "Febre do Ouro",
-            "Description": "<color=#FFFFFF>Ataques Especiais Reforçados</color>, <color=#FFFFFF>Ataques em Cadeia</color> e <color=#FFFFFF>Supremos</color> que causem <color=#FE437E>Dano de Éter</color> aumentam <color=#2BAD00>15%</color> do dano ao alvo de todos os aliados e <color=#2BAD00>0,5</color>/s da Recuperação de Energia do portador por 2s. Efeitos passivos de mesmo nome não são acumulados."
-        },
-        "2": {
-            "Title": "Febre do Ouro",
-            "Description": "<color=#FFFFFF>Ataques Especiais Reforçados</color>, <color=#FFFFFF>Ataques em Cadeia</color> e <color=#FFFFFF>Supremos</color> que causem <color=#FE437E>Dano de Éter</color> aumentam <color=#2BAD00>17,5%</color> do dano ao alvo de todos os aliados e <color=#2BAD00>0,58</color>/s da Recuperação de Energia do portador por 2s. Efeitos passivos de mesmo nome não são acumulados."
-        },
-        "3": {
-            "Title": "Febre do Ouro",
-            "Description": "<color=#FFFFFF>Ataques Especiais Reforçados</color>, <color=#FFFFFF>Ataques em Cadeia</color> e <color=#FFFFFF>Supremos</color> que causem <color=#FE437E>Dano de Éter</color> aumentam <color=#2BAD00>20%</color> do dano ao alvo de todos os aliados e <color=#2BAD00>0,65</color>/s da Recuperação de Energia do portador por 2s. Efeitos passivos de mesmo nome não são acumulados."
-        },
-        "4": {
-            "Title": "Febre do Ouro",
-            "Description": "<color=#FFFFFF>Ataques Especiais Reforçados</color>, <color=#FFFFFF>Ataques em Cadeia</color> e <color=#FFFFFF>Supremos</color> que causem <color=#FE437E>Dano de Éter</color> aumentam <color=#2BAD00>22%</color> do dano ao alvo de todos os aliados e <color=#2BAD00>0,72</color>/s da Recuperação de Energia do portador por 2s. Efeitos passivos de mesmo nome não são acumulados."
-        },
-        "5": {
-            "Title": "Febre do Ouro",
-            "Description": "<color=#FFFFFF>Ataques Especiais Reforçados</color>, <color=#FFFFFF>Ataques em Cadeia</color> e <color=#FFFFFF>Supremos</color> que causem <color=#FE437E>Dano de Éter</color> aumentam <color=#2BAD00>24%</color> do dano ao alvo de todos os aliados e <color=#2BAD00>0,8</color>/s da Recuperação de Energia do portador por 2s. Efeitos passivos de mesmo nome não são acumulados."
-        }
-    }
-}
+
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200141-BUR 1798212057 3098380652</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
