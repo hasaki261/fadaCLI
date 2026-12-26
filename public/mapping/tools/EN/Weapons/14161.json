@@ -1,39 +1,17 @@
-{
-    "ItemName": "Crimson Thirst",
-    "Rarity": 4,
-    "ImagePath": "Weapon_S_1611",
-    "Profession": {
-        "Type": "Armorer",
-        "Name": "Armorer"
-    },
-    "MainStat": {
-        "PropertyId": 13101,
-        "PropertyValue": 29
-    },
-    "SecondaryStat": {
-        "PropertyId": 13102,
-        "PropertyValue": 1920
-    },
-    "Talents": {
-        "1": {
-            "Title": "Bloodthirst",
-            "Description": "The equipper's CRIT Rate increases by <color=#2BAD00>25%</color>, and <color=#2EB6FF>Electric DMG</color> increases by <color=#2BAD00>15%</color>. When the equipper uses an <color=#FFFFFF>EX Special Attack</color> or triggers <color=#FFFFFF>Maim</color>, <color=#2EB6FF>Electric Sharp DMG</color> dealt increases by <color=#2BAD00>10%</color> for 40s. Repeated triggers reset the duration."
-        },
-        "2": {
-            "Title": "Bloodthirst",
-            "Description": "The equipper's CRIT Rate increases by <color=#2BAD00>27.5%</color>, and <color=#2EB6FF>Electric DMG</color> increases by <color=#2BAD00>17.5%</color>. When the equipper uses an <color=#FFFFFF>EX Special Attack</color> or triggers <color=#FFFFFF>Maim</color>, <color=#2EB6FF>Electric Sharp DMG</color> dealt increases by <color=#2BAD00>11.5%</color> for 40s. Repeated triggers reset the duration."
-        },
-        "3": {
-            "Title": "Bloodthirst",
-            "Description": "The equipper's CRIT Rate increases by <color=#2BAD00>30%</color>, and <color=#2EB6FF>Electric DMG</color> increases by <color=#2BAD00>20%</color>. When the equipper uses an <color=#FFFFFF>EX Special Attack</color> or triggers <color=#FFFFFF>Maim</color>, <color=#2EB6FF>Electric Sharp DMG</color> dealt increases by <color=#2BAD00>13%</color> for 40s. Repeated triggers reset the duration."
-        },
-        "4": {
-            "Title": "Bloodthirst",
-            "Description": "The equipper's CRIT Rate increases by <color=#2BAD00>32.5%</color>, and <color=#2EB6FF>Electric DMG</color> increases by <color=#2BAD00>22.5%</color>. When the equipper uses an <color=#FFFFFF>EX Special Attack</color> or triggers <color=#FFFFFF>Maim</color>, <color=#2EB6FF>Electric Sharp DMG</color> dealt increases by <color=#2BAD00>14.5%</color> for 40s. Repeated triggers reset the duration."
-        },
-        "5": {
-            "Title": "Bloodthirst",
-            "Description": "The equipper's CRIT Rate increases by <color=#2BAD00>35%</color>, and <color=#2EB6FF>Electric DMG</color> increases by <color=#2BAD00>25%</color>. When the equipper uses an <color=#FFFFFF>EX Special Attack</color> or triggers <color=#FFFFFF>Maim</color>, <color=#2EB6FF>Electric Sharp DMG</color> dealt increases by <color=#2BAD00>16%</color> for 40s. Repeated triggers reset the duration."
-        }
-    }
-}
+
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200070-BUR 1798324497 3030033166</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>

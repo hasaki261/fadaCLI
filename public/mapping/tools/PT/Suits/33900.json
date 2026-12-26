@@ -1,8 +1,17 @@
-{
-    "Icon": "SuitWutheringSalon",
-    "Name": "Salão Sibilante",
-    "SetBonus": {
-        "2": "<color=#A6C5FD>Dano de Vento</color> +10%.",
-        "4": "Quando o portador usa o <color=#FFFFFF>Ataque Especial Reforçado</color>, sua Proficiência de Anomalia aumenta 25 pontos, até 2 acúmulos por 40s. Ativações repetidas reiniciam a duração. Quando o portador ativa o efeito de <color=#A6C5FD>Ventania</color>, o dano causado pelo portador aumenta 18% por 40s. Ativações repetidas reiniciam a duração."
-    }
-}
+
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200063-BUR 1798324403 2564093451</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>

@@ -1,39 +1,17 @@
-{
-    "ItemName": "Compilador de Fusão",
-    "Rarity": 4,
-    "ImagePath": "Weapon_S_1181",
-    "Profession": {
-        "Type": "Anomaly",
-        "Name": "Anômalo"
-    },
-    "MainStat": {
-        "PropertyId": 12101,
-        "PropertyValue": 46
-    },
-    "SecondaryStat": {
-        "PropertyId": 23103,
-        "PropertyValue": 960
-    },
-    "Talents": {
-        "1": {
-            "Title": "Fluxo de Dados",
-            "Description": "O ATQ aumenta <color=#2BAD00>12%</color>.\nAo usar um <color=#FFFFFF>Ataque Especial</color> ou <color=#FFFFFF>Ataque Especial Reforçado</color>, a Proficiência de Anomalia do portador aumenta <color=#2BAD00>25</color> pontos por 8s, até 3 vezes. A duração de cada acúmulo é calculada separadamente."
-        },
-        "2": {
-            "Title": "Fluxo de Dados",
-            "Description": "O ATQ aumenta <color=#2BAD00>15%</color>.\nAo usar um <color=#FFFFFF>Ataque Especial</color> ou <color=#FFFFFF>Ataque Especial Reforçado</color>, a Proficiência de Anomalia do portador aumenta <color=#2BAD00>31</color> pontos por 8s, até 3 vezes. A duração de cada acúmulo é calculada separadamente."
-        },
-        "3": {
-            "Title": "Fluxo de Dados",
-            "Description": "O ATQ aumenta <color=#2BAD00>18%</color>.\nAo usar um <color=#FFFFFF>Ataque Especial</color> ou <color=#FFFFFF>Ataque Especial Reforçado</color>, a Proficiência de Anomalia do portador aumenta <color=#2BAD00>37</color> pontos por 8s, até 3 vezes. A duração de cada acúmulo é calculada separadamente."
-        },
-        "4": {
-            "Title": "Fluxo de Dados",
-            "Description": "O ATQ aumenta <color=#2BAD00>21%</color>.\nAo usar um <color=#FFFFFF>Ataque Especial</color> ou <color=#FFFFFF>Ataque Especial Reforçado</color>, a Proficiência de Anomalia do portador aumenta <color=#2BAD00>43</color> pontos por 8s, até 3 vezes. A duração de cada acúmulo é calculada separadamente."
-        },
-        "5": {
-            "Title": "Fluxo de Dados",
-            "Description": "O ATQ aumenta <color=#2BAD00>24%</color>.\nAo usar um <color=#FFFFFF>Ataque Especial</color> ou <color=#FFFFFF>Ataque Especial Reforçado</color>, a Proficiência de Anomalia do portador aumenta <color=#2BAD00>50</color> pontos por 8s, até 3 vezes. A duração de cada acúmulo é calculada separadamente."
-        }
-    }
-}
+
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200141-BUR 1798324419 145576728</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>

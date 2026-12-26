@@ -1,39 +1,17 @@
-{
-    "ItemName": "Precious Fossilized Core",
-    "Rarity": 3,
-    "ImagePath": "Weapon_A_Common_06",
-    "Profession": {
-        "Type": "Stun",
-        "Name": "Stun"
-    },
-    "MainStat": {
-        "PropertyId": 12101,
-        "PropertyValue": 40
-    },
-    "SecondaryStat": {
-        "PropertyId": 12202,
-        "PropertyValue": 600
-    },
-    "Talents": {
-        "1": {
-            "Title": "Behemoth Hunter",
-            "Description": "When the target's HP is no lower than 50%, the equipper inflicts <color=#2BAD00>10%</color> more Daze to the target. When the target's HP is no lower than 75%, this bonus is further increased by <color=#2BAD00>10%</color>."
-        },
-        "2": {
-            "Title": "Behemoth Hunter",
-            "Description": "When the target's HP is no lower than 50%, the equipper inflicts <color=#2BAD00>11.5%</color> more Daze to the target. When the target's HP is no lower than 75%, this bonus is further increased by <color=#2BAD00>11.5%</color>."
-        },
-        "3": {
-            "Title": "Behemoth Hunter",
-            "Description": "When the target's HP is no lower than 50%, the equipper inflicts <color=#2BAD00>13%</color> more Daze to the target. When the target's HP is no lower than 75%, this bonus is further increased by <color=#2BAD00>13%</color>."
-        },
-        "4": {
-            "Title": "Behemoth Hunter",
-            "Description": "When the target's HP is no lower than 50%, the equipper inflicts <color=#2BAD00>14.5%</color> more Daze to the target. When the target's HP is no lower than 75%, this bonus is further increased by <color=#2BAD00>14.5%</color>."
-        },
-        "5": {
-            "Title": "Behemoth Hunter",
-            "Description": "When the target's HP is no lower than 50%, the equipper inflicts <color=#2BAD00>16%</color> more Daze to the target. When the target's HP is no lower than 75%, this bonus is further increased by <color=#2BAD00>16%</color>."
-        }
-    }
-}
+
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-hhr-khhr2060033-HHR 1798324481 3664668485</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
