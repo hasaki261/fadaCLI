@@ -1,17 +1,8 @@
-
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-hhr-khhr2060044-HHR 1798448435 2146357888</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+{
+    "Icon": "SuitFangedMetal",
+    "Name": "Metal de Presas",
+    "SetBonus": {
+        "2": "<color=#F0D12B>Dano Físico</color> +10%",
+        "4": "Sempre que um membro da equipe provocar <color=#F0D12B>Ofensiva</color> em um inimigo, o portador causa 35% a mais de dano ao alvo durante 12s."
+    }
+}
